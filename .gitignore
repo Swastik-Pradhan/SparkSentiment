@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+.venv311/
+
+# Spark
+metastore_db/
+spark-warehouse/
+
+# Model Files
+imdb_sentiment_pipeline_model/
+
+# Parquet Data
+bronze_imdb/
+silver_imdb/
+gold_imdb/
+
+# OS Files
+.DS_Store
